@@ -7,6 +7,7 @@ class pot {
         pot(uint8_t pin, uint8_t filterSize = DEFAULT_FILTER);
         void begin();
         uint8_t read();
+        uint8_t readFiltered();
 
     private:
         uint8_t _pin;

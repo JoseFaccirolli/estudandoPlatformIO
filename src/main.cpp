@@ -12,4 +12,6 @@ void setup() {
 void loop() {
     Serial.print("Potenciometer value: " + myPot.read());
     delay(1000);
+    Serial.print("Filtered value: " + myPot.readFiltered());
+    delay(1000);
 }
